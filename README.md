@@ -1,2 +1,1 @@
-# azure-access-review-andrbac-audit
-Security flagged over-privileged users. Perform an RBAC audit
+Conducted RBAC access reviews to identify and document excessive privileges
