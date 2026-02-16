@@ -1,0 +1,8 @@
+azure-access-review-and-rbac-audit/
+├── README.md
+├── docs/
+│   ├── access-review.md
+│   └── remediation-plan.md
+├── scripts/
+│   └── audit-rbac.ps1
+├── screenshots/
